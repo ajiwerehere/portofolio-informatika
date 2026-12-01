@@ -1,0 +1,20 @@
+# OS generated files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# VS Code workspace settings
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies (if added in the future)
+node_modules/

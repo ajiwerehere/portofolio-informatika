@@ -1,0 +1,512 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta
+        name="description"
+        content="Portofolio mahasiswa Informatika — Backend Development, UI/UX dan Data Science"
+    >
+
+    <title>Septian Aji Saputra — Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background glow -->
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <a class="brand" href="#home">
+            <b>SA<span>·</span></b>
+            SEPTIAN
+            <small>/ PORTFOLIO</small>
+        </a>
+
+        <button class="menu" aria-label="Menu">
+            ☰
+        </button>
+
+        <nav>
+            <a href="#about">Tentang</a>
+            <a href="#skills">Keahlian</a>
+            <a href="#projects">Proyek</a>
+            <a href="#contact" class="pill">Kontak ↗</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+        <section class="hero wrap" id="home">
+
+            <!-- Hero content -->
+            <div>
+                <p class="eyebrow">
+                    <i></i>
+                    OPEN TO INTERNSHIP OPPORTUNITIES
+                </p>
+
+                <h1>
+                    Membangun sistem<br>
+                    <em>di balik pengalaman.</em>
+                </h1>
+
+                <p class="intro">
+                    Mahasiswa Informatika yang berfokus pada Backend Development,
+                    dengan ketertarikan pada UI/UX dan Data Science.
+                    Senang mengubah ide menjadi aplikasi yang fungsional,
+                    terstruktur, dan mudah digunakan.
+                </p>
+
+                <div class="actions">
+                    <a class="button" href="#projects">
+                        Jelajahi proyek ↘
+                    </a>
+
+                    <a class="button outline" href="#contact">
+                        Hubungi saya
+                    </a>
+                </div>
+
+                <!-- Statistics -->
+                <div class="stats">
+                    <div>
+                        <b>02</b>
+                        <small>Proyek unggulan</small>
+                    </div>
+
+                    <hr>
+
+                    <div>
+                        <b>Backend</b>
+                        <small>Fokus utama</small>
+                    </div>
+
+                    <hr>
+
+                    <div>
+                        <b>Informatika</b>
+                        <small>Bidang studi</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile -->
+            <div class="portrait-area">
+
+                <div class="ring r1"></div>
+                <div class="ring r2"></div>
+
+                <div class="portrait">
+
+                    <!-- Profile placeholder -->
+                    <div class="placeholder">
+                        <b>SA</b>
+                        <small>
+                            Tambahkan foto profil<br>
+                            <code>assets/profile.jpg</code>
+                        </small>
+                    </div>
+
+                    <!-- Profile photo -->
+                    <img
+                        src="assets/profile.jpg"
+                        alt="Foto profil"
+                        onload="this.style.display='block';this.previousElementSibling.style.display='none'"
+                        onerror="this.style.display='none'"
+                    >
+                </div>
+
+                <!-- Floating decorations -->
+                <span class="float f1">
+                    PHP · MySQL
+                </span>
+
+                <span class="float f2">
+                    Build / Learn / Iterate
+                </span>
+
+                <span class="decor">
+                    ⌘
+                </span>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT ================= -->
+        <section class="wrap section" id="about">
+
+            <p class="eyebrow">
+                01 / ABOUT ME
+            </p>
+
+            <h2>
+                Profil singkat<span>.</span>
+            </h2>
+
+            <div class="two-col">
+
+                <h3>
+                    Saya tertarik pada bagaimana teknologi dan logika backend
+                    bekerja untuk mendukung aplikasi yang bermanfaat.
+                </h3>
+
+                <div class="copy">
+
+                    <p>
+                        Sebagai mahasiswa Informatika, saya terus mengembangkan
+                        kemampuan melalui proyek mandiri dan tugas praktikum.
+                        Fokus saya saat ini adalah membangun fondasi backend
+                        yang kuat—mulai dari database, autentikasi, logika
+                        bisnis, hingga integrasi dengan antarmuka.
+                    </p>
+
+                    <p>
+                        Saya juga memiliki pemahaman dasar UI/UX dan Data Science,
+                        sehingga dapat melihat produk dari sisi pengalaman pengguna
+                        dan pengolahan data.
+                    </p>
+
+                    <span class="available">
+                        ● Terbuka untuk kesempatan magang
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+        <section class="wrap section" id="skills">
+
+            <p class="eyebrow">
+                02 / SKILL SET
+            </p>
+
+            <h2>
+                Area yang saya tekuni<span>.</span>
+            </h2>
+
+            <div class="skill-grid">
+
+                <!-- Backend -->
+                <article class="skill main-skill">
+
+                    <div class="icon">⌘</div>
+
+                    <small>MAIN FOCUS</small>
+
+                    <h3>Backend Development</h3>
+
+                    <p>
+                        Logika aplikasi, server-side programming,
+                        database relasional, autentikasi, CRUD,
+                        dan pengelolaan transaksi.
+                    </p>
+
+                    <div class="chips">
+                        <b>PHP Native</b>
+                        <b>MySQL</b>
+                        <b>SQL</b>
+                        <b>Git</b>
+                    </div>
+                </article>
+
+                <!-- UI/UX -->
+                <article class="skill">
+
+                    <div class="icon">◈</div>
+
+                    <small>FOUNDATION</small>
+
+                    <h3>UI / UX Design</h3>
+
+                    <p>
+                        Alur pengguna, layout, hierarki visual,
+                        usability, serta konsistensi antarmuka.
+                    </p>
+
+                    <div class="chips">
+                        <b>Wireframe</b>
+                        <b>Prototype</b>
+                        <b>Usability</b>
+                    </div>
+                </article>
+
+                <!-- Data Science -->
+                <article class="skill">
+
+                    <div class="icon">⌁</div>
+
+                    <small>FOUNDATION</small>
+
+                    <h3>Data Science</h3>
+
+                    <p>
+                        Eksplorasi data, preprocessing, visualisasi,
+                        dan pemahaman awal analisis data.
+                    </p>
+
+                    <div class="chips">
+                        <b>Python</b>
+                        <b>Pandas</b>
+                        <b>EDA</b>
+                        <b>Visualization</b>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section class="wrap section" id="projects">
+
+            <p class="eyebrow">
+                03 / SELECTED WORK
+            </p>
+
+            <div class="heading-row">
+
+                <h2>
+                    Proyek pilihan<span>.</span>
+                </h2>
+
+                <small>
+                    02 PROJECTS
+                </small>
+            </div>
+
+            <div class="projects">
+
+                <!-- Project 1: FinTrack -->
+                <article class="project">
+
+                    <div class="project-img">
+
+                        <img
+                            src="assets/dashboard.png"
+                            alt="FinTrack dashboard"
+                        >
+
+                        <label>
+                            FINANCIAL DASHBOARD
+                        </label>
+                    </div>
+
+                    <div class="project-info">
+
+                        <small>
+                            01 / WEB APPLICATION · PHP & MYSQL
+                        </small>
+
+                        <h3>FinTrack</h3>
+
+                        <p>
+                            Aplikasi pengelolaan keuangan personal untuk
+                            mencatat pemasukan dan pengeluaran, menetapkan
+                            budget bulanan, serta memantau pola keuangan
+                            melalui dashboard dan visualisasi analytics.
+                        </p>
+
+                        <div class="chips">
+                            <b>Backend</b>
+                            <b>CRUD</b>
+                            <b>Budgeting</b>
+                            <b>Chart.js</b>
+                        </div>
+
+                        <div class="project-actions">
+
+                            <a
+                                class="repo"
+                                data-repo="fintrack"
+                                href="https://github.com/ajiwerehere/FinTrack"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                GitHub Repository ↗
+                            </a>
+
+                            <button class="gallery" data-gallery="fintrack">
+                                Lihat Galeri ↗
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Online Shop -->
+                <article class="project">
+
+                    <div class="project-img shop">
+
+                        <img
+                            src="assets/online-shop.png"
+                            alt="Online Shop Website"
+                        >
+
+                        <label>
+                            ONLINE SHOP / WEB APPLICATION
+                        </label>
+                        
+                    </div>
+
+                    <div class="project-info">
+
+                        <small>
+                            02 / E-COMMERCE · PHP & MYSQL
+                        </small>
+
+                        <h3>Online Shop</h3>
+
+                        <p>
+                            Web penjualan online dengan autentikasi pengguna,
+                            katalog produk, keranjang belanja, checkout,
+                            riwayat transaksi, serta panel admin untuk
+                            mengelola kategori, produk, pengguna,
+                            dan status transaksi.
+                        </p>
+
+                        <div class="chips">
+                            <b>Authentication</b>
+                            <b>Cart & Checkout</b>
+                            <b>Admin CRUD</b>
+                            <b>Transactions</b>
+                        </div>
+
+                        <div class="project-actions">
+
+                            <a
+                                class="repo"
+                                data-repo="shop"
+                                href="https://github.com/ajiwerehere/online-shop"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                GitHub Repository ↗
+                            </a>
+
+                            <button class="gallery" data-gallery="shop">
+                                Lihat Galeri ↗
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section class="wrap section contact" id="contact">
+
+            <div class="contact-card">
+
+                <div>
+
+                    <p class="eyebrow">
+                        04 / LET'S CONNECT
+                    </p>
+
+                    <h2>
+                        Mari mulai<br>
+                        <em>berkolaborasi.</em>
+                    </h2>
+
+                    <p>
+                        Siap belajar, berkembang, dan berkontribusi
+                        dalam tim melalui kesempatan magang.
+                    </p>
+                </div>
+
+                <a
+                    class="button"
+                    id="email"
+                    href="mailto:septiancom23@gmail.com"
+                >
+                    Email saya ↗
+                </a>
+            </div>
+
+            <!-- Social links -->
+            <div class="social">
+
+                <a id="github" href="https://github.com/ajiwerehere">
+                    GitHub ↗
+                </a>
+
+                <span>
+                    Indonesia · Informatika
+                </span>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+
+        <span>
+            © 2026 SEPTIAN AJI SAPUTRA
+        </span>
+
+        <span>
+            DESIGNED WITH INTENTION <i>✳</i>
+        </span>
+
+        <a href="#home">
+            BACK TO TOP ↑
+        </a>
+    </footer>
+
+    <!-- ================= PROJECT GALLERY MODAL ================= -->
+    <div class="modal" id="modal">
+
+        <div class="shade"></div>
+
+        <div class="modal-box">
+
+            <button class="close">
+                ×
+            </button>
+
+            <p id="caption">
+                FinTrack
+            </p>
+
+            <img
+                id="preview"
+                src=""
+                alt="Screenshot proyek"
+            >
+
+            <div class="modal-nav">
+
+                <button id="prev">
+                    ← Sebelumnya
+                </button>
+
+                <span id="count"></span>
+
+                <button id="next">
+                    Berikutnya →
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification toast -->
+    <div class="toast" id="toast"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
